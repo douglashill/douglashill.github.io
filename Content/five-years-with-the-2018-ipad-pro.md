@@ -74,7 +74,7 @@ Given the 10th-generation iPad from 2022 moved the front-facing camera to the lo
 
 Following on about designing the hardware for landscape orientation primarily, all iPads to date are just big iPhones with regard to connector position. Since my iPad is usually in landscape, the USB-C port is usually in the middle on the right-hand side. It looks out of place. Note how the ports on laptops are almost always at the far ends of the sides, not in the middle.
 
-I would make use of a headphone jack, but it’s not a huge deal. I also use wired headphone with my Nintendo Switch, so I have to attach and detach the adapter to move between devices, which is OK, but not very elegant. I acknowledge the thinness of the device might preclude this connector from being viable.
+I would make use of a headphone jack, but it’s not a huge deal. I also use wired headphones with my Nintendo Switch, so I have to attach and detach the adapter to move between devices, which is OK, but not very elegant. I acknowledge the thinness of the device might preclude this connector from being viable.
 
 More USB ports would be nice, but not essential. I use my Mac for power distribution to charge various smaller devices. Maybe a couple of fully featured ports on the keyboard attachment would be a good compromise.
 
@@ -100,7 +100,7 @@ The 2018 iPad Pro is my favourite computer of all time.
 
 I hope my next computer is an iPad designed for primarily for laptop and desktop use that can also be used as a tablet. Think _laptop with a detachable screen_ rather than _tablet that you can use with a keyboard and mouse_. I’m looking for a computer that:
 
-- Is ludicrously fast so I can get work done without waiting for the computer for years to come.
+- Is ludicrously fast so I can get work done for years to come without waiting for the computer.
 - Has high enough specs to run iOS and macOS together. It should be able to do everything a Mac can do.
 - Keeps the 13-inch screen size.
 - Has a fabulous front-facing camera for video calls that’s centred for landscape orientation.
