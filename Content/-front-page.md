@@ -1,9 +1,9 @@
 title: Douglas Hill
 %%%
 
-I make software to help people learn and achieve more. Since 2015, I’ve worked fully remotely at [Nutrient](https://www.nutrient.io/) (previously known as PSPDFKit) and been an organiser of [NSLondon](https://nslondon.com/).
+I make software to help people learn and achieve more. Since 2015, I’ve worked fully remotely at [Nutrient](https://www.nutrient.io/) (previously known as PSPDFKit), and I was a long-time organiser of [NSLondon](https://nslondon.com/).
 
-For a few years, I was a [digital nomad](https://www.nutrient.io/blog/remote-work/), but these days [I don’t fly](four-years-without-flying/) and spend my time near London or Innsbruck. When I’m not doing computers, you’ll find me ice skating, wakeboarding, skiing or snowboarding.
+For a few years, I was a [digital nomad](https://www.nutrient.io/blog/remote-work/), but these days [I don’t fly](four-years-without-flying/). I live in the mountains around Innsbruck. When I’m not doing computers, you’ll find me ice skating, wakeboarding, skiing or snowboarding.
 
 You can see my [recent posts](recent/) and [articles archive](archive/). If you like, you can [follow me](follow/).
 
